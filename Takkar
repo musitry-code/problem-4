@@ -1,0 +1,8 @@
+Tbutton=int(input())
+kJbnutto=int(input())
+if Tbutton>kJbnutto:
+    print("MAGA!")
+elif Tbutton<kJbnutto:
+    print("FAKE NEWS!")
+else:
+    print("WORLD WAR 3!")
